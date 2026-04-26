@@ -1,0 +1,280 @@
+body{
+  background-color: #000000;
+}
+
+.header-common {
+  display: flex;
+  flex-direction: column;
+  background-color: #000000;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  align-items: center;
+  width: 100%;
+  position: relative;
+  z-index: 10;
+}
+
+.header-top {
+  display: flex;
+  align-items: center;
+  position: relative;
+  width: 100%;
+  padding: 0 20px;
+}
+
+.logo-container {
+  display: flex;
+  gap: 15px;
+}
+
+.logo-image {
+  width: 60px;
+  height: 60px;
+  margin-top: 40%;
+}
+
+.logo-text {
+  font-size: 38px;
+  font-weight: bold;
+  color: white;
+  white-space: nowrap;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* Media queries for the logo text */
+@media screen and (max-width: 992px) {
+  .logo-text {
+    font-size: 24px;
+    margin: auto;
+  }
+}
+
+@media screen and (max-width: 600px) {
+    
+  .logo-text {
+    font-size: 24px;
+  }
+
+  .auth-link {
+    padding: 8px 12px;
+    font-size: 14px;
+}
+}
+
+.auth-buttons {
+  position: absolute;
+  right: 70px;
+  display: flex;
+  gap: 10px;
+}
+
+.auth-link {
+  color: white;
+  background-color: #000000;
+  padding: 10px 15px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-size: 16px;
+  transition: background-color 0.3s;
+}
+
+.auth-link.login {
+  background-color: #977def;
+  color: rgb(0, 0, 0);
+}
+
+.auth-link:hover {
+  background-color: #ffffff;
+  color: rgb(0, 0, 0);
+}
+
+/* Navigation Bar */
+.nav-bar {
+  margin: auto;
+  width: 100%;
+  max-width: 1065px;
+  height: 56px;
+  position: relative;
+  margin-top: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 15px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+  z-index: 1;
+}
+
+.nav-bar::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(71, 73, 126, 0.8);
+  border-radius: 15px;
+  z-index: -1;
+  filter: blur(10px);
+}
+
+.nav-bar:hover {
+  box-shadow: 0 0 20px rgba(241, 195, 79, 0.7), 0 0 30px rgba(184, 138, 220, 0.5);
+}
+
+.nav-button {
+  background-color: #977def;
+  color: #2b2b2b;
+  padding: 10px 20px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(130, 94, 3, 0.5), 0 0 25px rgba(241, 195, 79, 0.3);
+  transition: background-color 0.3s;
+}
+
+.nav-button:hover {
+  background-color: hsl(0, 0%, 0%);
+  color: rgb(255, 255, 255);
+}
+
+.icon-btn {
+  position: relative;
+  text-decoration: none;
+  font-size: 1.2rem;
+  color: white;
+  padding: 5px;
+  transition: transform 0.2s;
+  margin: auto;
+  left:-240%;
+}
+
+.icon-btn:hover {
+  transform: scale(1.1);
+}
+
+.badge {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background-color: #dc3545;
+  color: white;
+  border-radius: 50%;
+  padding: 2px 6px;
+  font-size: 0.7rem;
+  min-width: 18px;
+  text-align: center;
+}
+
+/* Mobile menu styles */
+.mobile-menu-btn {
+  display: none;
+}
+
+/* Header Icons */
+.header-icons {
+  position: absolute;
+  right: 20px;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+/* Additional mobile menu styles */
+@media screen and (max-width: 768px) {
+  .header-top {
+    flex-direction: column;
+  }
+
+  .auth-buttons, .header-icons {
+    position: static;
+    margin-top: 10px;
+  }
+      
+  .header-icons {
+    display: none;
+  }
+    
+  .logo-container {
+    margin-bottom: 10px;
+  }
+
+  .mobile-menu-btn {
+    display: block;
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    z-index: 1000;
+}
+
+.mobile-menu-btn span {
+    display: block;
+    width: 33px;
+    height: 4px;
+    margin: 5px 0;
+    background-color: white;
+    border-radius: 3px;
+}
+  
+.nav-bar {
+  height: auto;
+  flex-direction: column;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+  padding: 0;
+}
+
+.nav-bar.active {
+  max-height: 500px;
+  padding: 10px 0;
+}
+    
+.nav-button {
+  margin: 5px 0;
+  width: 90%;
+  text-align: center;
+}
+
+.mobile-user-actions .icon-btn {
+  font-size: 1.4rem;
+  padding: 8px;
+  left: 5%;
+}
+  
+}
+
+@media (min-width: 769px) {
+  .icon-btn {
+    right: 140%;
+  }
+  
+  .mobile-menu-btn {
+      display: none;
+  }
+  
+  .nav-bar {
+      display: flex;
+      flex-direction: row;
+  }
+  
+  .mobile-user-actions {
+      display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .header-text { font-size: 6vw; }
+  .main-heading { font-size: 7vw; }
+  .workout-features span { font-size: 4.5vw; }
+  .workout-cta-button { font-size: 5vw; }
+  .diet-title { font-size: 18px; }
+  .diet-feature-text { font-size: 16px; }
+  .logo-image { width: 50px; height: 50px; }
+}
+

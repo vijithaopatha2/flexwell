@@ -1,0 +1,59 @@
+.meeting-table {
+  font-family: "Arial", sans-serif;
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #1c1e24;
+  color: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.meeting-table th,
+.meeting-table td {
+  padding: 12px 15px;
+  text-align: left;
+}
+
+.meeting-table th {
+  background-color: #2b2d34;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.meeting-table tbody tr {
+  background-color: #1c1e24;
+}
+
+.meeting-table tbody tr:hover {
+  background-color: #333742;
+}
+
+.meeting-table td {
+  border-bottom: 1px solid #444950;
+}
+
+.schedule-btn {
+  padding: 8px 16px;
+  background-color: #00bcd4;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.schedule-btn:hover {
+  background-color: #0097a7;
+  transform: scale(1.05);
+}
+
+.schedule-btn:focus {
+  outline: none;
+}
+
+td button a {
+  text-decoration: none;
+  color: white;
+}

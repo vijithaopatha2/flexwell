@@ -1,0 +1,275 @@
+.profile-container {
+    color: white;
+    padding: 20px;
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    background-color: #1c1e24;
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.back-btn {
+    left: 20px;
+    position: fixed;
+    padding: 5px 10px;
+    color: white;
+    border: 1px solid white;
+    background-color: rgba(0, 0, 0);
+    border-radius: 100px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+    transition: color 0.3s ease;
+    z-index: 1000;
+    position: relative;
+  }
+  
+  .back-btn:hover {
+    background-color: rgba(89, 89, 89, 0.8);
+  }
+
+.profile-info {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+} 
+
+.profile-info h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+
+.profile-info p {
+    margin: 0;
+    color: #888;
+}
+
+.cprofile{
+    height:100px;
+    width: 100px;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.stat-card {
+    background-color: #1c1e24;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.stat-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.stat-title {
+    font-size: 1.1em;
+    color: #888;
+}
+
+.stat-value {
+    font-size: 2em;
+    margin: 0;
+}
+
+.progress-section {
+    background-color: #1c1e24;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.progress-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.progress-chart {
+    height: 300px;
+    /* Chart will be implemented with JavaScript */
+}
+
+.plans-section {
+    background-color: #1c1e24;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.plans-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.add-plan-btn {
+    background-color: #aa71e8;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+    transition: color 0.3s ease;
+}
+
+.add-plan-btn:hover {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+.plans-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 20px;
+}
+
+.plan-card {
+    background-color: #282c34;
+    padding: 20px;
+    border-radius: 8px;
+    position: relative;
+}
+
+.plan-status {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 12px;
+}
+
+.plan-card.active .plan-status {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.plan-card.completed .plan-status {
+    background-color: #888;
+    color: white;
+}
+
+.plan-card h3 {
+    margin: 0 0 15px 0;
+    font-size: 1.2em;
+}
+
+.plan-details {
+    margin-bottom: 15px;
+}
+
+.plan-details p {
+    margin: 5px 0;
+    color: #888;
+    font-size: 0.9em;
+}
+
+.plan-progress {
+    margin: 15px 0;
+}
+
+.progress-bar {
+    background-color: #1c1e24;
+    height: 8px;
+    border-radius: 4px;
+    margin-bottom: 5px;
+}
+
+.progress {
+    background-color: #aa71e8;
+    height: 100%;
+    border-radius: 4px;
+    transition: width 0.3s ease;
+}
+
+.view-plan-btn {
+    width: 100%;
+    padding: 10px;
+    background-color: transparent;
+    border: 1px solid #aa71e8;
+    color: #aa71e8;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 600;
+    font-size: 16px;
+    text-decoration: none;
+}
+ 
+.view-plan-btn:hover {
+    background-color: #ffffff;
+    color: #aa71e8;
+}
+
+/* Remove lines 193-204 and update the original definitions at lines 64-81 to: */
+
+.progress-section {
+    background-color: #1c1e24;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    height: 400px;  /* Add fixed height */
+}
+
+.progress-chart {
+    width: 100%;
+    height: 300px !important;  /* Force height with !important to override Chart.js */
+    max-height: 300px;  /* Add max-height */
+    position: relative;
+}
+
+#timeRange{
+    background-color: #45474c;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 7px;
+    
+}
+
+
+/* Media Queries */
+@media screen and (max-width: 576px) {
+    .header-container {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .stat-card {
+        padding: 15px;
+    }
+
+    .plans-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .plan-card {
+        padding: 15px;
+    }
+}

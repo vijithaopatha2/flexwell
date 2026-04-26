@@ -1,0 +1,162 @@
+.container {
+    width: 100%;
+    max-width: 1160px;
+    min-height: 616px;
+    margin: 40px auto;
+    padding: 20px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    overflow: visible;
+}
+
+.pricing-row {
+    display: flex;
+    justify-content: center;
+    gap: 29px;
+}
+
+.pricing-card { 
+    width: 367px;
+    height: 616px;
+    position: relative;  
+    border-radius: 50px;
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.50);
+    margin-bottom: 30px;
+    flex: 0 0 auto;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pricing-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 15px 30px rgba(0, 0, 0, 0.6);
+    z-index: 1; /* Ensure hovered card appears above others */
+}
+
+.pricing-card.left {  background: rgba(60, 60, 60, 0.80); }
+.pricing-card.middle { background: rgba(0, 0, 0, 0.50); border: solid white;}
+.pricing-card.right { background: rgba(86, 86, 86, 0.80); }
+
+/* Customize glow color for each card type */
+.pricing-card.left:hover {
+    filter: drop-shadow(0 0 20px rgba(120, 119, 119, 0.8));
+}
+
+.pricing-card.middle:hover {
+    filter: drop-shadow(0 0 25px rgba(255, 255, 255, 0.4));
+}
+
+.pricing-card.right:hover {
+    filter: drop-shadow(0 0 20px rgba(127, 125, 125, 0.8));
+}
+
+.plan-title {
+    width: 267px;
+    height: 51px;
+    margin: 14px auto;
+    background: black;
+    border-radius: 100px;
+    color: white;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 16px;
+    text-align: center;
+    line-height: 51px;
+}
+
+.plan-title.middle{
+    background: rgba(60, 60, 60, 0.80);
+    border-radius: 100px;
+}
+.description {
+    width: 293px;
+    margin: 20px 37px;
+    color: white;
+    font-family: Questrial;
+    font-size: 16px;
+    line-height: 25px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap; /* Ensure the text is truncated */
+    cursor: pointer;
+}
+
+.description:hover {
+    overflow: visible;
+    white-space: normal; /* Allow the full description to appear */
+    background: rgba(0, 0, 0); /* Optional: Add a background for better visibility */
+    padding: 10px;
+    border-radius: 5px;
+    position: absolute;
+    z-index: 10;
+}
+.price {
+    margin-left: 37px;
+    color: white;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 35px;
+    line-height: 35px;
+}
+.divider {
+    width: 293px;
+    margin: 20px 37px;
+    border-top: 3px solid #BCBCBC;
+}
+.feature-list {
+    margin-left: 37px;
+}
+.feature-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    color: white;
+    font-family: Questrial;
+    font-size: 16px;
+}
+.check-icon {
+    width: 34px;
+    height: 34px;
+    margin-right: 10px;
+    position: relative;
+}
+.check-icon::after {
+    content: "";
+    position: absolute;
+    width: 17px;
+    height: 17px;
+    top: 10px;
+    left: 5px;
+    background: white;
+    border-radius: 100px;
+}
+.button-container {
+    position: absolute;
+    bottom: 30px;
+    left: 37px;
+    display: flex;
+    gap: 10px;
+}
+.btn {
+    width: 140px;
+    height: 52px;
+    border-radius: 50px;
+    border: none;
+    color: white;
+    font-family: Questrial;
+    font-size: 16px;
+    cursor: pointer;
+}
+.btn-primary { background: #FF3D00; }
+.btn-secondary { background: #000000; }
+
+@media (max-width: 1200px) {
+    .container {
+        padding: 20px;
+    }
+    
+    .pricing-card {
+        margin: 15px auto;
+    }
+}

@@ -1,0 +1,245 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    min-height: 100vh;
+    background-image: url('../images/login-bg.png');
+    background-size: cover;
+    background-position: center;
+    color: #FFFFFF;
+    font-family: Arial, sans-serif;
+}
+.container {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+} 
+
+.left-column {
+    flex: 0.75;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.right-column {
+    flex: 1;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 40px;
+}
+
+.form {
+    background-color: #1a1a1a;
+    padding: 40px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-height: 92vh;
+    justify-content: center;
+}
+
+
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 90%;
+    padding: 10px;
+    margin: 20px 0;
+    border-radius: 5px;
+    background-color: #333333;
+    color: #FFFFFF;
+    font-size: 16px;
+    align-self: center;
+    border: none;
+}
+
+.form input:focus { 
+    outline: none;
+    border-color: #a2c5e9;
+    border: 1px solid #7079db;
+}
+
+input::placeholder {
+    color: #AAAAAA;
+}
+
+.submit-btn {
+    width: 50%;
+    padding: 10px;
+    margin-top: 20px;
+    color: #FFFFFF;
+    background: linear-gradient(to right, #aa71e8, #7079db);    
+    border: none;
+    border-radius: 20px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    align-self: center;
+    font-weight: bold;
+    transition: color 0.3s;
+    transition: background 0.3s ease, transform 0.3s ease; /* Ensure transition is applied */
+}
+
+.submit-btn:hover {
+    background: linear-gradient(to right, #7079db, #aa71e8); /* Reverse gradient */
+    transform: scale(1.05);
+}
+
+.switch-link {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #AAAAAA;
+    text-align: center;
+}
+
+.switch-link a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.switch-link a:hover {
+    text-decoration: underline;
+}
+
+.header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;  
+    align-items: center;
+    padding: 20px;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.header a{
+    text-decoration: none;
+    color: white;
+}
+
+.name{
+    color: white;
+}
+
+.logo {
+    width: 50px;
+    height: 50px;
+    margin: 0px;
+}
+.chip a{
+    padding: 8px 16px;
+    background-color: #f5f5f500;
+    border-radius: 20px;
+    font-size: 14px;
+    color: #ffffff;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    transition: color 0.3s;
+    border: 1px solid #ccc;
+
+}
+
+.chip a:hover {
+    background-color: #e0e0e0;
+    color: #000000;
+}
+
+.login-image{
+    margin-top: 50px;
+}
+
+.error-popup {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background-color: #ff4444;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    display: none;
+    z-index: 1000;
+    animation: slideIn 0.3s forwards;
+}
+
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000; /* Ensure it appears above other elements */
+}
+
+/* Modal Content */
+.modal-content {
+    background-color: #272525;
+    padding: 20px 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    max-width: 400px;
+    width: 90%;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Close Button */
+.close-btn {
+    background: linear-gradient(to right, #aa71e8, #7079db);    
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.close-btn:hover {
+    background-color: #45a049;
+}
+
+/* Fade-in Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+
+@keyframes slideIn {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}

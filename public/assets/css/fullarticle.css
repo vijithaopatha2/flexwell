@@ -1,0 +1,185 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: black;
+  color: white;
+}
+
+.back-btn {
+  position: fixed; 
+  top: 20px;
+  left: 20px;
+  padding: 5px 10px;
+  color: white;
+  border: 1px solid white;
+  background-color: rgba(0, 0, 0);
+  border-radius: 100px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+  z-index: 1000;
+}
+
+.back-btn:hover {
+  background-color: rgba(89, 89, 89, 0.8);
+}
+ 
+.hero {
+  background-image: url('../../assets/images/article1.png'); /* Replace with your image URL */
+  background-size: cover;
+  background-position: center;
+  height: 60vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  position: relative;
+  background-color: #000000;
+}
+
+.hero .overlay {
+  background: rgba(0, 0, 0, 0.8);
+  padding: 20px;
+  border-radius: 5px;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+}
+
+.testimonial {
+  background: #4c4848;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.testimonial .profile-pic {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.testimonial blockquote {
+  font-style: italic;
+  margin: 0 auto 10px;
+  max-width: 600px;
+}
+
+.testimonial .author {
+  font-weight: bold;
+  color: #d0bfbf;
+}
+.article {
+  padding: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.article p {
+  margin-bottom: 20px;
+  text-align: justify;
+}
+
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .article {
+    padding: 15px;
+  }
+}
+
+/* Small devices (phones, 576px and down) */
+@media screen and (max-width: 576px) {
+  
+  .back-btn {
+    top: 10px;
+    left: 10px;
+    padding: 8px 15px;
+    font-size: 14px;
+}
+ 
+.back-btn span {
+    font-size: 18px;
+}
+  
+  .hero {
+      height: 30vh;
+  }
+
+  .hero h1 {
+      font-size: 24px;
+      padding: 0 15px;
+      text-align: center;
+  }
+
+  .testimonial {
+      padding: 20px 15px;
+  }
+
+  .testimonial-content {
+      width: 100%;
+      padding: 15px;
+  }
+
+  .profile-pic {
+      width: 60px;
+      height: 60px;
+  }
+
+  blockquote {
+      font-size: 16px;
+      line-height: 1.4;
+      margin: 15px 0;
+  }
+
+  .author {
+      font-size: 14px;
+  }
+
+  .article {
+      padding: 20px 15px;
+  }
+
+  .article p {
+      font-size: 16px;
+      line-height: 1.5;
+      margin-bottom: 15px;
+  }
+}
+
+/* Medium devices (tablets, 768px and down) */
+@media screen and (max-width: 768px) {
+  .hero {
+      height: 40vh;
+  }
+
+  .hero h1 {
+      font-size: 32px;
+  }
+
+  .testimonial-content {
+      width: 90%;
+      padding: 20px;
+  }
+
+  .article {
+      padding: 30px 20px;
+  }
+}
+
+/* Large devices (laptops, 992px and down) */
+@media screen and (max-width: 992px) {
+  .testimonial-content {
+      width: 80%;
+  }
+
+  .article {
+      padding: 40px 30px;
+  }
+}

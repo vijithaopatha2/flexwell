@@ -1,0 +1,355 @@
+.main-content{
+    flex: 1;
+    padding: 35px;
+    background-color: rgb(0, 0, 0);
+    overflow-y: auto;
+    transition: width 0.5s ease;
+    margin-left: 250px;
+}
+
+.meal-form {
+    background: #1c1e24;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.form-input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 4px;
+    font-size: 16px;
+    background-color: #495057;
+    color: white;
+    border: none;
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+textarea.form-input {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.rich-editor {
+    min-height: 300px;
+}
+
+.current-image {
+    margin: 10px 0;
+}
+
+.current-image img {
+    max-width: 200px;
+    max-height: 200px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.image-preview {
+    max-width: 200px;
+    max-height: 200px;
+    margin: 10px 0;
+}
+
+.form-group input[type="file"] {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.form-actions {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+    justify-content: space-between;
+}
+
+.submit-btn {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+    background-color: #aa71e8;
+    color: white;
+    transition: color 0.3s;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+.submit-btn:hover {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+
+
+.closeBtn {
+    padding: 8px 16px; 
+    background-color: #f56262 !important;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-right: auto;
+}
+
+.closeBtn:hover {
+    background-color: #932424;
+}
+
+.instruction-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+    align-items: center;
+    border: none;
+}
+
+.step-number {
+    width: 80px;
+    background-color: #495057;
+    color: white;
+    padding: 8px;
+    border: none;
+    border-radius: 4px;
+}
+
+.step-number::placeholder{
+    color: #c0bcbc;
+}
+
+.number-input{
+    width: 110px;
+    background-color: #495057;
+    color: white;
+    border: none;
+    font-size: 15px;
+    border-radius: 4px;
+}
+
+.number-input::placeholder{
+    color: #c0bcbc;
+}
+
+.instruction-text {
+    flex: 1;
+    background-color: #495057;
+    color: white;
+    width: 100%;
+    padding: 8px;
+    border: none;
+    border-radius: 4px;
+}
+
+.instruction-text::placeholder{
+    color: #c0bcbc;
+}
+
+.remove-instruction {
+    background: #ff4444;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 25px;
+    height: 25px;
+    cursor: pointer;
+}
+
+.add-instruction-btn {
+    background: #aa71e8;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-weight: 600;
+    transition: background-color 0.3s;
+    transition: color 0.3s;
+
+}
+
+.add-instruction-btn:hover {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+
+.ingredient-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+    align-items: center;
+}
+
+.ingredient-row select,
+.ingredient-row input {
+    flex: 1; 
+    padding: 8px;
+    border-radius: 4px;
+    background-color: #495057;
+    color: white;
+    border: none;
+}
+
+.remove-ingredient {
+    background: #ff4444;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 25px;
+    height: 25px;
+    cursor: pointer;
+}
+
+.add-ingredient-btn {
+    background: #aa71e8;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-weight: 600;
+    transition: background-color 0.3s;
+    transition: color 0.3s;
+}
+
+.add-ingredient-btn:hover {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+.ingredient-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.ingredient-select {
+    flex: 2;
+}
+
+.unit-display {
+    width: 1200px;
+    flex: 1;
+    padding: 7px;
+    background-color: #495057;
+    color: #ffffff;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.flash-message {
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 4px;
+    text-align: center;
+    animation: fadeOut 5s forwards;
+}
+
+.flash-message.success {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.flash-message.error {
+    background-color: #f44336;
+    color: white;
+}
+
+@keyframes fadeOut {
+    0% { opacity: 1; }
+    90% { opacity: 1; }
+    100% { opacity: 0; display: none; }
+}
+
+.popup-modal{
+    position: fixed;
+    z-index: 1;
+    left: 50%;
+    bottom: 20px; /* Adjust this value to move the modal up or down */
+    transform: translateX(-50%);
+    width: 80%;
+    max-width: 400px;
+    justify-content: center;
+    display: none;
+    align-items: center;
+    padding: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.popup-modal-content {
+    background-color: #716d6d; 
+    color: white;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%;
+    text-align: center;
+    position: relative;
+    border-radius: 100px;
+}
+
+.popup-close-btn {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    color: #fffcfc;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.popup-close-btn:hover,
+.popup-close-btn:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.select-container {
+    position: relative;
+    display: inline-block;
+    width: 300px;
+}
+
+.ingredient-search {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 5px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.ingredient-select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+.ingredient-select option {
+    padding: 8px;
+}

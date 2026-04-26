@@ -1,0 +1,136 @@
+<?php
+
+class MedicalConsultantModel{
+    use Model;
+
+    protected $table = 'medical_consultant';
+    protected $allowedColumns = ['McID','Specialization','UserID'];
+
+    /**
+     * Get a consultant by user ID
+     * 
+     * @param int $userId The user ID
+     * @return object|bool Consultant object or false if not found
+     */
+    public function getByUserId($userId) {
+        $data = $this->where(['UserID' => $userId]);
+        if ($data) {
+            return $data[0];
+        }
+        return false;
+    }
+
+    public function getMedicalConsultantByUserId($userId) {
+        $data = $this->where(['UserID' => $userId]);
+        
+        // Check if where() returned a non-empty array before accessing index 0
+        if (is_array($data) && !empty($data)) { 
+            return $data[0]; 
+        }
+        
+        // Return false if where() didn't return a usable array of results
+        return false;
+    }
+    
+    /**
+     * Get a consultant by ID
+     * 
+     * @param int $id The consultant ID
+     * @return object|bool Consultant object or false if not found
+     */
+    public function getById($id) {
+        $data = $this->where(['McID' => $id]);
+        if ($data) {
+            return $data[0];
+        }
+        return false;
+    }
+    
+    /**
+     * Create a new consultant
+     * 
+     * @param array $data Consultant data
+     * @return int|bool New consultant ID or false on failure
+     */
+    public function createConsultant($data) {
+        return $this->insert($data);
+    }
+    
+    /**
+     * Update a consultant
+     * 
+     * @param int $id Consultant ID
+     * @param array $data Updated consultant data
+     * @return bool True on success, false on failure
+     */
+    public function updateConsultant($id, $data) {
+        return $this->update($id, $data);
+    }
+
+    /**
+     * Get all consultants by specialization
+     * 
+     * @param string $specialization exercise|nutrition|both
+     * @return array|bool Array of consultant objects or false if none found
+     */
+    public function getBySpecialization($specialization) {
+        if ($specialization === 'both') {
+            return $this->findAll();
+        }
+        
+        return $this->where(['Specialization' => $specialization]);
+    }
+    
+    /**
+     * Get available time slots for a specific consultant
+     * 
+     * @param int $consultantId The consultant ID
+     * @param string $date Date in Y-m-d format
+     * @return array|bool Array of time slot objects or false if none found
+     */
+    public function getAvailableTimeSlots($consultantId, $date) {
+        $query = "SELECT * FROM consultant_availability 
+                 WHERE consultant_id = :consultant_id 
+                 AND date = :date 
+                 AND is_booked = 0 
+                 ORDER BY start_time ASC";
+                 
+        return $this->query($query, [
+            'consultant_id' => $consultantId,
+            'date' => $date
+        ]);
+    }
+    
+    /**
+     * Gets all consultants with their user information joined
+     * 
+     * @return array|bool Array of consultant objects with user info or false if none found
+     */
+    public function getAllWithUserInfo() {
+        $query = "SELECT mc.*, u.UserName, u.Email
+                 FROM $this->table mc 
+                 JOIN users u ON mc.UserID = u.UserID";
+                 
+        return $this->query($query);
+    }
+    
+    /**
+     * Gets consultants by specialization with user information joined
+     * 
+     * @param string $specialization exercise|nutrition|both
+     * @return array|bool Array of consultant objects with user info or false if none found
+     */
+    public function getBySpecializationWithUserInfo($specialization) {
+        if ($specialization === 'both') {
+            return $this->getAllWithUserInfo();
+        }
+        
+        $query = "SELECT mc.*, u.UserName, u.Email
+                 FROM $this->table mc 
+                 JOIN users u ON mc.UserID = u.UserID 
+                 WHERE mc.Specialization = :specialization 
+                 OR mc.Specialization = 'both'";
+                 
+        return $this->query($query, ['specialization' => $specialization]);
+    }
+}

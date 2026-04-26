@@ -1,0 +1,1 @@
+CREATE TABLE `Flexwell_DB`.`medical_consultant` (`McID` INT AUTO_INCREMENT PRIMARY KEY , `Specialization` ENUM('exercise','nutrition','both') NOT NULL , `UserID` INT NOT NULL ) ENGINE = InnoDB;

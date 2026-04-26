@@ -1,0 +1,341 @@
+#main-content {
+  display: flex;
+  justify-content: space-around;
+}
+
+.form-container {
+  font-family: Arial, sans-serif;
+  background-color: #282c34;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  max-width: 400px;
+  width: 100%;
+}
+
+.form-container h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+  color: #61dafb;
+}
+
+.form-group {
+  margin-bottom: 0.7rem;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.9rem;
+  margin-bottom: 0.3rem;
+  color: #bbbbbb;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 0.5rem 0.8rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 4px;
+  background-color: #3c4048;
+  color: #ffffff;
+  outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border: 1px solid #61dafb;
+}
+
+form button {
+  width: 100%;
+  padding: 0.8rem;
+  font-size: 1rem;
+  background-color: #61dafb;
+  border: none;
+  border-radius: 4px;
+  color: #1c1e24;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+form button:hover {
+  background-color: #52c2e4;
+}
+
+/* start availability show table */
+.header-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  background-color: #1c1e24;
+}
+
+.add-slot-btn {
+  background-color: #61dafb;
+  color: black;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.add-slot-btn:hover {
+  background-color: #4db5e6;
+}
+
+.weekly-schedule {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 15px;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* .day-column {
+    min-width: 120px;
+} */
+
+.day-column h3 {
+  text-align: center;
+  padding: 10px;
+  background: #f5f5f5;
+  border-radius: 5px;
+  margin: 0 0 10px 0;
+}
+
+.time-slots {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.time-slot {
+  background: #e3f2fd;
+  padding: 8px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.time {
+  font-size: 0.9em;
+}
+
+.delete-slot {
+  background: none;
+  border: none;
+  color: #ff5252;
+  cursor: pointer;
+  font-size: 1.2em;
+  padding: 0 5px;
+}
+
+/* Modal Styles */
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+}
+
+.modal-content {
+  background: white;
+  width: 90%;
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  border-radius: 10px;
+  position: relative;
+}
+
+.close-modal {
+  position: absolute;
+  right: 15px;
+  top: 10px;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.form-group select,
+.form-group input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.submit-btn {
+  background-color: #61dafb;
+  color: black;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.submit-btn:hover {
+  background-color: #4db5e6;
+}
+
+.availability-container {
+  padding: 0 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  max-width: 600px;
+  height: 140vh;
+}
+
+.calendar-navigation {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 10px;
+}
+
+.calendar-navigation button {
+  padding: 8px 16px;
+  background-color: #61dafb;
+  color: black;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.calendar-navigation button:hover {
+  background-color: #4db5e6;
+}
+
+.calendar-navigation span {
+  color: white;
+  width: 1000px;
+}
+
+.schedule-grid {
+  display: flex;
+  max-width: 600px;
+  border: 1px solid #878383;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* .time-column, .day-column {
+    flex: 1;
+} */
+
+.date-header {
+  height: 4dvh;
+  background: #f8f9fa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  border-bottom: 2px solid #ddd;
+  padding: 30px 20px;
+  text-align: center;
+  max-width: 70px;
+}
+
+.time-label {
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 1px solid #c7c0c0;
+  color: #fff;
+}
+
+.time-cell {
+  height: 40px;
+  border-left: 1px solid #c7c0c0;
+  border-bottom: 1px solid #c7c0c0;
+  position: relative;
+  cursor: pointer;
+  transition: background-color 1 ease;
+  max-width: 80px;
+}
+
+.time-cell:hover {
+  background-color: #f8f9fa;
+}
+
+.time-cell.available {
+  background-color: #e3f2fd;
+}
+
+.delete-slot {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  background: rgba(255, 0, 0, 0.7);
+  border: none;
+  color: white;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  padding: 0;
+}
+
+.delete-slot:hover {
+  background: rgba(255, 0, 0, 0.9);
+}
+
+.time-cell.available:hover .delete-slot {
+  background-color: #bbdefb;
+}
+
+.manually-colored {
+  background-color: #61dafb !important; /* Orange color */
+  opacity: 0.9; /* Makes it slightly transparent */
+}
+
+/* Optional: style for when a slot is both available and manually colored */
+.time-cell.available.manually-colored {
+  background-color: #ffa726 !important; /* Slightly different orange */
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .weekly-schedule {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .weekly-schedule {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .weekly-schedule {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* end availability show table */

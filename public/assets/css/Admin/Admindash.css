@@ -1,0 +1,158 @@
+.main-content {
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  padding: 20px; /* Add padding to the main content for better spacing */
+}
+
+.main-content .cards {
+  padding: 20px 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.main-content .cards .card {
+  width: 250px;
+  height: 150px;
+  background-color: #1c1e24;
+  padding: 20px 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  border-radius: 8px;
+}
+
+.main-content .cards .card .box {
+  text-align: center;
+}
+
+.main-content .cards .card .box h1 {
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+.main-content .cards .card .box h3 {
+  font-size: 1rem;
+  color: #a7a9ae;
+}
+
+.main-content .cards .card .icon-class img {
+  width: 50px;
+  height: 50px;
+}
+
+.charts-box {
+  margin-top: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 30px;
+}
+
+/* Individual Chart Containers */
+.chart-container {
+  width: 45%;
+  background-color: #1c1e24;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.chart-container canvas {
+  width: 100%;
+  /* max-width: 300px; */
+  height: 100%;
+}
+
+.tables-row {
+  margin-top: 25px;
+  display: grid;
+  grid-template-columns: 1fr ;
+  gap: 1.5rem;
+  padding: 5px;
+}
+
+.table-card {
+  background-color: #272831;
+  border-radius: 12px;
+  padding: 1.25rem;
+}
+
+.table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th {
+  text-align: left;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #21232e;
+  font-weight: 500;
+  color: rgb(144, 141, 141);
+}
+
+.table td {
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #2a2a2a;
+}
+
+.status {
+  padding: 0.25rem 0.5rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  display: inline-block;
+}
+
+.status-completed {
+  background-color: rgba(76, 175, 80, 0.15);
+  color: green;
+}
+
+.status-upcoming {
+  background-color: rgba(33, 150, 243, 0.15);
+  color: white;
+}
+
+.status-missed {
+  background-color: rgba(244, 67, 54, 0.15);
+  color: red;
+}
+
+.view-all {
+  color: white;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+
+
+/* Responsive Adjustment */
+@media (max-width: 768px) {
+  .charts-box {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .chart-container {
+    width: 100%; /* Full width on smaller screens */
+    margin-bottom: 20px; /* Space between charts */
+  }
+
+  .chart-container canvas {
+    max-width: 90%; /* Adjust canvas size within the container */
+  }
+}

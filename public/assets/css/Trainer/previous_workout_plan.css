@@ -1,0 +1,495 @@
+.plan-container {
+    color: white;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.back-btn {
+    padding: 8px 16px;
+    color: white;
+    border: 1px solid white;
+    background-color: transparent;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    margin-bottom: 20px;
+}
+
+.back-btn:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.plan-header {
+    background-color: #1c1e24;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.plan-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.plan-title h1 {
+    margin: 0;
+    font-size: 2em;
+}
+
+.plan-status {
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.9em;
+    font-weight: 500;
+}
+
+.plan-status.active {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.plan-meta {
+    display: flex;
+    gap: 30px;
+}
+
+.meta-item {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.label {
+    color: #888;
+    font-size: 0.9em;
+}
+
+.progress-section {
+    background-color: #1c1e24;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.progress-bar {
+    background-color: #282c34;
+    height: 25px;
+    border-radius: 12.5px;
+    overflow: hidden;
+    margin-top: 15px;
+}
+
+.progress {
+    background-color: #aa71e8;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 500;
+    transition: width 0.3s ease;
+}
+
+.plan-details {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.details-card, .schedule-card, .tracking-card {
+    background-color: #1c1e24;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.schedule-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.workout-days {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.day-card {
+    background-color: #282c34;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.day-card h3 {
+    margin: 0 0 10px 0;
+    color: #aa71e8;
+}
+
+.workout-type {
+    color: #888;
+    font-size: 0.9em;
+    margin-bottom: 10px;
+}
+
+.exercise-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.exercise-list li {
+    padding: 8px 0;
+    border-bottom: 1px solid #3a3d44;
+}
+
+.exercise-list li:last-child {
+    border-bottom: none;
+}
+
+.tracking-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+}
+
+.stat-item {
+    background-color: #282c34;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.stat-label {
+    display: block;
+    color: #888;
+    margin-bottom: 5px;
+}
+
+.stat-value {
+    font-size: 1.5em;
+    font-weight: 500;
+}
+
+.action-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+}
+
+.delete-btn, .edit-btn, .complete-btn {
+    padding: 12px 24px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: all 0.3s ease;
+}
+
+.delete-btn {
+    background-color: transparent;
+    border: 1px solid #f44336;
+    color: #f44336;
+}
+
+.edit-btn {
+    background-color: transparent;
+    border: 1px solid #aa71e8;
+    color: #aa71e8;
+}
+
+.complete-btn {
+    background-color: #4CAF50;
+    border: none;
+    color: white;
+}
+
+.delete-btn:hover {
+    background-color: #f44336;
+    color: white;
+}
+
+.edit-btn:hover {
+    background-color: #aa71e8;
+    color: white;
+}
+
+.complete-btn:hover {
+    background-color: #45a049;
+}
+
+/* Additional styles for previous plan view */
+.plan-status.completed {
+    background-color: #45474c;
+    color: white;
+}
+
+.results-section {
+    background-color: #1c1e24;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.results-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.result-card {
+    background-color: #282c34;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.result-label {
+    color: #888;
+    font-size: 0.9em;
+}
+
+.circular-progress {
+    position: relative;
+    width: 120px;
+    height: 120px;
+}
+
+.progress-circle {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background: conic-gradient(#aa71e8 92%, #3a3d44 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.progress-circle::before {
+    content: '';
+    position: absolute;
+    width: 80%;
+    height: 80%;
+    background-color: #282c34;
+    border-radius: 50%;
+}
+
+.progress-value {
+    position: relative;
+    font-size: 1.5em;
+    font-weight: 600;
+}
+
+.result-value {
+    display: flex;
+    align-items: baseline;
+    gap: 5px;
+}
+
+.result-value .number {
+    font-size: 2em;
+    font-weight: 600;
+}
+
+.result-value .unit {
+    color: #888;
+    font-size: 1.2em;
+}
+
+.achievement-list {
+    list-style: none;
+    padding: 0;
+    margin: 15px 0 0 0;
+}
+
+.achievement-list li {
+    padding: 8px 0;
+    padding-left: 25px;
+    position: relative;
+}
+
+.achievement-list li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+}
+
+.achievement-list li.achieved::before {
+    background-color: #4CAF50;
+}
+
+.achievement-list li.partial::before {
+    background-color: #FFA726;
+}
+
+.notes-section {
+    background-color: #1c1e24;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.notes-content {
+    background-color: #282c34;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+.duplicate-btn, .export-btn {
+    padding: 12px 24px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: all 0.3s ease;
+}
+
+.duplicate-btn {
+    background-color: transparent;
+    border: 1px solid #aa71e8;
+    color: #aa71e8;
+}
+
+.export-btn {
+    background-color: #aa71e8;
+    border: none;
+    color: white;
+}
+
+.duplicate-btn:hover {
+    background-color: #aa71e8;
+    color: white;
+}
+
+.export-btn:hover {
+    background-color: #8a48e8;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 768px) {
+    .results-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .result-card {
+        padding: 15px;
+    }
+
+    .circular-progress {
+        width: 100px;
+        height: 100px;
+    }
+
+    .progress-value {
+        font-size: 1.2em;
+    }
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+    .plan-meta {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .action-buttons {
+        flex-direction: column;
+    }
+
+    .delete-btn, .edit-btn, .complete-btn {
+        width: 100%;
+    }
+}
+
+/* Program Overview Styles */
+.details-card {
+    background-color: #1c1e24;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.details-card h2 {
+    color: #fff;
+    margin-bottom: 15px;
+    font-size: 1.5em;
+}
+
+.details-card p {
+    color: #e4e4e4;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.goals {
+    background-color: #282c34;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+.goals h3 {
+    color: #aa71e8;
+    margin-bottom: 15px;
+    font-size: 1.2em;
+}
+
+/* Trainer's Notes Styles */
+.notes-section {
+    background-color: #1c1e24;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.notes-section h2 {
+    color: #fff;
+    margin-bottom: 15px;
+    font-size: 1.5em;
+}
+
+.notes-content {
+    background-color: #282c34;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.notes-content p {
+    color: #e4e4e4;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Responsive adjustments for these sections */
+@media screen and (max-width: 768px) {
+    .details-card,
+    .notes-section {
+        padding: 20px;
+    }
+
+    .goals {
+        padding: 15px;
+    }
+
+    .details-card h2,
+    .notes-section h2 {
+        font-size: 1.3em;
+    }
+
+    .goals h3 {
+        font-size: 1.1em;
+    }
+}

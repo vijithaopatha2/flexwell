@@ -1,0 +1,26 @@
+
+
+  .toolbar {
+    margin-bottom: 10px;
+  }
+
+  .tbutton, .tselect, .tinput {
+    padding: 5px 10px;
+    margin-right: 5px;
+    cursor: pointer;
+  }
+
+  #linkInput[type="text"] {
+    width: 200px;
+  }
+
+  #editor {
+    border: 1px solid #ccc;
+    padding: 10px;
+    min-height: 200px;
+    max-width: 100%;
+    overflow-y: auto;
+    font-size: 16px;
+    line-height: 1.5;
+    color:white; 
+  }

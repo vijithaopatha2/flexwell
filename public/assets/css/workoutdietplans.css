@@ -1,0 +1,76 @@
+
+#content-switcher-container {
+    width: 366px;
+    margin: auto;
+    text-align: center;
+}
+
+.ContentSwitcher {
+    position: relative;
+    width: 366px;
+    height: 57px;
+}
+
+.Rectangle21 {
+    position: absolute;
+    width: 366px;
+    height: 57px;
+    background: #FFFFFF;
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.50);
+    border-radius: 50px;
+    z-index: 1;
+}
+
+.Rectangle22 {
+    position: absolute;
+    width: 201px;
+    height: 57px;
+    background: #FF3D00;
+    box-shadow: 0px 10px 10px rgba(0, 0, 0, 0.50) inset;
+    border-radius: 50px;
+    z-index: 2;
+    transition: left 0.3s ease;
+}
+
+.Rectangle22 {
+    left: 0; /* Default position for Workout */
+}
+
+.Rectangle22.active {
+    left: 165px; /* Position for Diet */
+}
+
+.WorkoutPlans,
+.DietPlans {
+    position: absolute;
+    font-family: Montserrat, sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 35px;
+    top: 11px;
+    z-index: 3;
+    transition: color 0.3s ease;
+}
+
+.WorkoutPlans {
+    left: 35px;
+    color: white;
+}
+
+.DietPlans {
+    left: 226px;
+    color: #FF3D00;
+}
+
+.Rectangle22.active ~ .DietPlans {
+    color: white;
+}
+
+.Rectangle22.active ~ .WorkoutPlans {
+    color: #FF3D00;
+}
+
+#content-display {
+     /* margin-top: 20px; */
+    margin: auto;
+}

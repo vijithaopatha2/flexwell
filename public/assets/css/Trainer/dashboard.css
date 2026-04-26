@@ -1,0 +1,97 @@
+.header-icons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px; 
+}
+
+.icon-btn {
+    position: relative;
+    text-decoration: none;
+    font-size: 1.5rem;
+    color: white;
+    padding: 8px;
+    transition: transform 0.2s;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon-btn:hover {
+    transform: scale(1.1);
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.badge {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background-color: #dc3545;
+    color: white;
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 0.7rem;
+    min-width: 18px;
+    text-align: center;
+}
+
+.welcome-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.meetings-table-container {
+    margin-top: 20px;
+    background: #1c1e23;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(38, 39, 44, 0.1);
+    color: white;
+}
+
+.meetings-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.meetings-table th, .meetings-table td {
+    text-align: left;
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.meetings-table th {
+    background: #181717;
+    font-weight: bold;
+}
+
+.meetings-table tr:hover {
+    background: #313030;
+    color: white;
+}
+
+.join-btn {
+    display: inline-block;
+    padding: 8px 12px;
+    background: #28a745;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.join-btn:hover {
+    background: #218838;
+}
+
+.no-link {
+    color: #888;
+    font-style: italic;
+}

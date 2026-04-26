@@ -1,0 +1,87 @@
+.main-content {
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  min-height: 100vh; /* Make sure content takes at least full viewport height */
+}
+
+.profile-container {
+  max-width: 600px;
+  width: 100%;
+  margin: 20px 0;
+  padding: 15px;
+  display: flex;
+  align-items: center; /* Center items vertically */
+  background-color: #1c1e24;
+  border-radius: 15px;
+  gap: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.profile-img img {
+  border-radius: 50%;
+  background-color: black;
+  border: 1px solid #fff;
+}
+
+.profile-details {
+  font-size: 16px;
+}
+
+.profile-details p {
+  margin: 10px 0;
+}
+
+.change-password {
+  max-width: 600px;
+  width: 100%;
+  margin-top: 40px;
+  padding: 20px;
+  background-color: #1c1e24;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.change-password h2 {
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+  color: #fff;
+}
+
+.change-password form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.change-password label {
+  font-size: 1rem;
+  color: #ccc;
+}
+
+.change-password input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #333;
+  background-color: #2a2e38;
+  color: #fff;
+  font-size: 1rem;
+}
+
+.change-password button {
+  padding: 12px 20px;
+  background-color: black;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.change-password button:hover {
+  background-color: #333; /* Lighter black for hover effect */
+}

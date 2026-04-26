@@ -1,0 +1,882 @@
+.plan-container {
+    color: white;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.back-btn {
+    padding: 8px 16px;
+    color: white;
+    border: 1px solid white;
+    background-color: transparent;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    margin-bottom: 20px;
+}
+
+.back-btn:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.plan-header {
+    background-color: #1c1e24;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.plan-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.plan-title h1 {
+    margin: 0;
+    font-size: 2em;
+}
+
+.plan-status {
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.9em;
+    font-weight: 500;
+}
+
+.plan-status.active {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.plan-meta {
+    display: flex;
+    gap: 30px;
+}
+
+.meta-item {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.label {
+    color: #888;
+    font-size: 0.9em;
+}
+
+.progress-section {
+    background-color: #1c1e24;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.progress-bar {
+    background-color: #282c34;
+    height: 25px;
+    border-radius: 12.5px;
+    overflow: hidden;
+    margin-top: 15px;
+}
+
+.progress {
+    background-color: #aa71e8;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 500;
+    transition: width 0.3s ease;
+}
+
+.plan-details {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.details-card, .schedule-card, .tracking-card {
+    background-color: #1c1e24;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.schedule-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.workout-days {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.day-card {
+    background-color: #282c34;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.day-card h3 {
+    margin: 0 0 10px 0;
+    color: #aa71e8;
+}
+
+.workout-type {
+    color: #888;
+    font-size: 0.9em;
+    margin-bottom: 10px;
+}
+
+.exercise-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.exercise-list li {
+    padding: 8px 0;
+    border-bottom: 1px solid #3a3d44;
+}
+
+.exercise-list li:last-child {
+    border-bottom: none;
+}
+
+.tracking-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+}
+
+.stat-item {
+    background-color: #282c34;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.stat-label {
+    display: block;
+    color: #888;
+    margin-bottom: 5px;
+}
+
+.stat-value {
+    font-size: 1.5em;
+    font-weight: 500;
+}
+
+.action-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+}
+
+.delete-btn, .edit-btn, .complete-btn {
+    padding: 12px 24px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: all 0.3s ease;
+}
+
+.delete-btn {
+    background-color: transparent;
+    border: 1px solid #f44336;
+    color: #f44336;
+}
+
+.edit-btn {
+    background-color: transparent;
+    border: 1px solid #aa71e8;
+    color: #aa71e8;
+}
+
+.complete-btn {
+    background-color: #4CAF50;
+    border: none;
+    color: white;
+}
+
+.delete-btn:hover {
+    background-color: #f44336;
+    color: white;
+}
+
+.edit-btn:hover {
+    background-color: #aa71e8;
+    color: white;
+}
+
+.complete-btn:hover {
+    background-color: #45a049;
+}
+
+/* Additional styles for diet plan specific elements */
+.nutrition-overview {
+    background-color: #1c1e24;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.macro-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.macro-item {
+    background-color: #282c34;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.macro-label {
+    color: #888;
+    font-size: 0.9em;
+}
+
+.macro-value {
+    font-size: 2em;
+    font-weight: 600;
+    color: #aa71e8;
+}
+
+.macro-unit {
+    color: #888;
+    font-size: 0.9em;
+}
+
+/* Meal Schedule Styles */
+.meal-schedule {
+    background-color: #1c1e24;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.meals-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.meal-card {
+    background-color: #282c34;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.meal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.meal-time {
+    color: #888;
+    font-size: 0.9em;
+}
+
+.meal-content {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.meal-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px solid #3a3d44;
+}
+
+.meal-macros {
+    display: flex;
+    gap: 15px;
+    color: #888;
+    font-size: 0.9em;
+    margin-top: 10px;
+}
+
+/* Supplements Section */
+.supplements-section {
+    background-color: #1c1e24;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.supplements-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.supplement-card {
+    background-color: #282c34;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.supplement-card h3 {
+    color: #aa71e8;
+    margin-bottom: 10px;
+}
+
+.supplement-card p {
+    color: #888;
+    font-size: 0.9em;
+    margin-bottom: 10px;
+}
+
+.dosage {
+    display: inline-block;
+    background-color: #1c1e24;
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 0.9em;
+}
+
+/* Notes Section */
+.notes-section {
+    background-color: #1c1e24;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.notes-content {
+    background-color: #282c34;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+.dietary-restrictions ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0;
+}
+
+.dietary-restrictions li {
+    padding: 5px 0;
+    padding-left: 20px;
+    position: relative;
+}
+
+.dietary-restrictions li::before {
+    content: '•';
+    position: absolute;
+    left: 0;
+    color: #aa71e8;
+}
+
+.additional-notes {
+    margin-top: 20px;
+}
+
+.additional-notes h3 {
+    margin-bottom: 10px;
+}
+
+/* Additional styles for previous diet plan */
+.plan-status.completed {
+    background-color: #45474c;
+    color: white;
+}
+
+.results-section {
+    background-color: #1c1e24;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.results-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.result-card {
+    background-color: #282c34;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.circular-progress {
+    position: relative;
+    width: 120px;
+    height: 120px;
+}
+
+.progress-circle {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: conic-gradient(#aa71e8 85%, #3a3d44 0);
+}
+
+.progress-circle::before {
+    content: '';
+    position: absolute;
+    width: 80%;
+    height: 80%;
+    background-color: #282c34;
+    border-radius: 50%;
+}
+
+.progress-value {
+    position: relative;
+    font-size: 1.5em;
+    font-weight: 600;
+}
+
+.achievement-section {
+    background-color: #1c1e24;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.achievement-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.achievement-card {
+    background-color: #282c34;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.achievement-list li, .challenge-list li {
+    padding: 8px 0;
+    padding-left: 25px;
+    position: relative;
+}
+
+.achievement-list li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+}
+
+.achievement-list li.achieved::before {
+    background-color: #4CAF50;
+}
+
+.achievement-list li.partial::before {
+    background-color: #FFA726;
+}
+
+.challenge-list li::before {
+    content: '•';
+    position: absolute;
+    left: 10px;
+    color: #aa71e8;
+}
+
+.meal-compliance {
+    background-color: #1c1e24;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.compliance-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.compliance-card {
+    background-color: #282c34;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.compliance-rate {
+    font-size: 2em;
+    font-weight: 600;
+    color: #aa71e8;
+    margin: 15px 0;
+}
+
+.compliance-card p {
+    color: #888;
+    font-size: 0.9em;
+}
+
+.duplicate-btn, .export-btn {
+    padding: 12px 24px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: all 0.3s ease;
+}
+
+.duplicate-btn {
+    background-color: transparent;
+    border: 1px solid #aa71e8;
+    color: #aa71e8;
+}
+
+.export-btn {
+    background-color: #aa71e8;
+    border: none;
+    color: white;
+}
+
+.duplicate-btn:hover {
+    background-color: #aa71e8;
+    color: white;
+}
+
+.export-btn:hover {
+    background-color: #8a48e8;
+}
+
+/* Additional styles for previous diet plan */
+.plan-status.completed {
+    background-color: #45474c;
+    color: white;
+}
+
+.results-section {
+    background-color: #1c1e24;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.results-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.result-card {
+    background-color: #282c34;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.circular-progress {
+    position: relative;
+    width: 120px;
+    height: 120px;
+}
+
+.progress-circle {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: conic-gradient(#aa71e8 85%, #3a3d44 0);
+}
+
+.progress-circle::before {
+    content: '';
+    position: absolute;
+    width: 80%;
+    height: 80%;
+    background-color: #282c34;
+    border-radius: 50%;
+}
+
+.progress-value {
+    position: relative;
+    font-size: 1.5em;
+    font-weight: 600;
+}
+
+.achievement-section {
+    background-color: #1c1e24;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.achievement-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.achievement-card {
+    background-color: #282c34;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.achievement-list li, .challenge-list li {
+    padding: 8px 0;
+    padding-left: 25px;
+    position: relative;
+}
+
+.achievement-list li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+}
+
+.achievement-list li.achieved::before {
+    background-color: #4CAF50;
+}
+
+.achievement-list li.partial::before {
+    background-color: #FFA726;
+}
+
+.challenge-list li::before {
+    content: '•';
+    position: absolute;
+    left: 10px;
+    color: #aa71e8;
+}
+
+.meal-compliance {
+    background-color: #1c1e24;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.compliance-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.compliance-card {
+    background-color: #282c34;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.compliance-rate {
+    font-size: 2em;
+    font-weight: 600;
+    color: #aa71e8;
+    margin: 15px 0;
+}
+
+.compliance-card p {
+    color: #888;
+    font-size: 0.9em;
+}
+
+.duplicate-btn, .export-btn {
+    padding: 12px 24px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: all 0.3s ease;
+}
+
+.duplicate-btn {
+    background-color: transparent;
+    border: 1px solid #aa71e8;
+    color: #aa71e8;
+}
+
+.export-btn {
+    background-color: #aa71e8;
+    border: none;
+    color: white;
+}
+
+.duplicate-btn:hover {
+    background-color: #aa71e8;
+    color: white;
+}
+
+.export-btn:hover {
+    background-color: #8a48e8;
+}
+
+.notes-section {
+    background-color: #1c1e24;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.notes-content {
+    background-color: #282c34;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.assessment-notes {
+    margin-bottom: 25px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #3a3d44;
+}
+
+.assessment-notes h3,
+.recommendations h3 {
+    color: #aa71e8;
+    margin-bottom: 15px;
+    font-size: 1.2em;
+}
+
+.assessment-notes p {
+    line-height: 1.6;
+    color: #e4e4e4;
+    margin-bottom: 15px;
+}
+
+.recommendations ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.recommendations li {
+    padding: 8px 0 8px 25px;
+    position: relative;
+    line-height: 1.4;
+    color: #e4e4e4;
+}
+
+.recommendations li::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    color: #aa71e8;
+}
+
+/* Additional responsive adjustments */
+@media screen and (max-width: 768px) {
+    .results-grid,
+    .compliance-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .circular-progress {
+        width: 100px;
+        height: 100px;
+    }
+
+    .progress-value {
+        font-size: 1.2em;
+    }
+}
+
+/* Additional responsive adjustments */
+@media screen and (max-width: 768px) {
+    .results-grid,
+    .compliance-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .circular-progress {
+        width: 100px;
+        height: 100px;
+    }
+
+    .progress-value {
+        font-size: 1.2em;
+    }
+}
+
+/* Additional Responsive Adjustments */
+@media screen and (max-width: 768px) {
+    .macro-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .meals-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .supplements-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .meal-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+
+    .meal-macros {
+        justify-content: space-between;
+        width: 100%;
+    }
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+    .plan-meta {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .action-buttons {
+        flex-direction: column;
+    }
+
+    .delete-btn, .edit-btn, .complete-btn {
+        width: 100%;
+    }
+}

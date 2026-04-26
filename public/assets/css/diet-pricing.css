@@ -1,0 +1,300 @@
+.Group8400 {
+    width: 1160px;
+    height: 616px;
+    position: relative;
+    margin: auto;
+  }
+
+  .Group31, .Group32 {
+    width: 367px;
+    height: 616px;
+    position: absolute;
+    top: 0px;
+  }
+
+  .Group31 {
+    left: 396px;
+  }
+
+  .Group32 {
+    left: 0px;
+  }
+
+  .Rectangle23, .Rectangle25, .Rectangle26 {
+    width: 367px;
+    height: 616px;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.50);
+    border-radius: 50px;
+  }
+
+  .Rectangle23 {
+    background: rgba(60.56, 60.56, 60.56, 0.80);
+  }
+
+  .Rectangle25 {
+    background: rgba(86.06, 86.06, 86.06, 0.80);
+    left: 793px;
+  }
+
+  .Rectangle26 {
+    background: rgba(0, 0, 0, 0.50);
+  }
+
+  .Group19, .Group18, .Group20 {
+    width: 267px;
+    height: 51px;
+    position: absolute;
+    left: 50px;
+    top: 14px;
+  }
+
+  .Group20 {
+    left: 843px;
+  }
+
+  .Group19 .Rectangle26, .Group18 .Rectangle26, .Group20 .Rectangle26 {
+    width: 267px;
+    height: 51px;
+    background: black;
+    border-radius: 100px;
+  }
+
+  .Week, .Day, .Month {
+    position: absolute;
+    color: white;
+    font-size: 16px;
+    font-family: Montserrat;
+    font-weight: 700;
+    line-height: 35px;
+    word-wrap: break-word;
+  }
+
+  .Week {
+    left: 59px;
+    top: 8px;
+    text-align: center;
+  }
+
+  .Day {
+    left: 67px;
+    top: 8px;
+  }
+
+  .Month {
+    width: 155px;
+    height: 35px;
+    left: 56px;
+    top: 8px;
+    text-align: center;
+  }
+
+  .Rp60000, .Rp15000, .Rp150000 {
+    position: absolute;
+    color: white;
+    font-size: 35px;
+    font-family: Montserrat;
+    font-weight: 700;
+    line-height: 35px;
+    word-wrap: break-word;
+  }
+
+  .Rp60000 {
+    left: 37.03px;
+    top: 281px;
+  }
+
+  .Rp15000 {
+    left: 37px;
+    top: 281px;
+  }
+
+  .Rp150000 {
+    width: 187px;
+    height: 35px;
+    left: 832.03px;
+    top: 281px;
+  }
+
+  .Line4, .Line5, .Line6 {
+    width: 293.06px;
+    height: 0px;
+    position: absolute;
+    top: 337px;
+    border: 3px #BCBCBC solid;
+  }
+
+  .Line4 {
+    left: 36.97px;
+  }
+
+  .Line5 {
+    left: 37px;
+  }
+
+  .Line6 {
+    left: 832px;
+  }
+
+  .Group24, .Group25, .Group26, .Group21, .Group22, .Group23, .Group27, .Group28, .Group29 {
+    width: 233px;
+    height: 37px;
+    position: absolute;
+    left: 37px;
+  }
+
+  .Group24 { top: 352px; }
+  .Group25 { top: 403px; }
+  .Group26 { top: 454px; }
+  .Group21 { top: 352px; }
+  .Group22 { top: 403px; }
+  .Group23 { top: 454px; }
+  .Group27 { left: 830px; top: 352px; }
+  .Group28 { left: 830px; top: 403px; }
+  .Group29 { left: 830px; top: 454px; }
+
+  .LoremIpsumDolorSitAmet {
+    position: absolute;
+    left: 37px;
+    top: 2px;
+    color: white;
+    font-size: 16px;
+    font-family: Questrial;
+    font-weight: 400;
+    line-height: 15px;
+    word-wrap: break-word;
+  }
+
+  .LoremIpsumDolorSitAmetConsecteturAdipiscingElitVestibulumFaucibusInterdumNuncEtEleifendNequeSagittisEtDonecDignissimQuamEuAliquetFermentum {
+    width: 293px;
+    position: absolute;
+    color: white;
+    font-size: 16px;
+    font-family: Questrial;
+    font-weight: 400;
+    line-height: 25px;
+    word-wrap: break-word;
+  }
+
+  .Group30 {
+    width: 1160px;
+    height: 616px;
+    left: 0px;
+    top: 0px;
+    position: absolute;
+  }
+
+  .Group8399 {
+    width: 1160px;
+    height: 616px;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+  }
+
+  .CheckLine {
+    width: 34px;
+    height: 34px;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+  }
+
+  .Vector {
+    width: 17.04px;
+    height: 17.03px;
+    position: absolute;
+    left: 5.15px;
+    top: 10.47px;
+    background: white;
+    border-radius: 100px;
+  }
+
+  .ButtonJoin {
+    width: 300px;
+    height: 61px;
+    position: absolute;
+    top: 526px;
+  }
+
+  .ButtonJoin:nth-of-type(1) { left: 37px; }
+  .ButtonJoin:nth-of-type(2) { left: 433px; }
+  .ButtonJoin:nth-of-type(3) { left: 832px; }
+
+  .Group12 {
+    width: 140px;
+    height: 61px;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+  }
+
+  .Rectangle7 {
+    width: 140px;
+    height: 52px;
+    position: absolute;
+    background: black;
+    border-radius: 50px;
+  }
+
+  .Rectangle6 {
+    width: 140px;
+    height: 52px;
+    position: absolute;
+    border-radius: 50px;
+    border: 3px white solid;
+  }
+
+  .Group12:first-child .Rectangle7 { left: 150px; top: 9px; }
+  .Group12:first-child .Rectangle6 { 
+    left: 150px; 
+    top: 0px;
+    background: #000000;
+  }
+  .Group12:last-child .Rectangle7 { left: 0px; top: 9px; }
+  .Group12:last-child .Rectangle6 { 
+    left: 0px; 
+    top: 0px;
+    background: #FF3D00;
+  }
+
+  .JoinNow {
+    position: absolute;
+    color: white;
+    font-size: 16px;
+    font-family: Questrial;
+    font-weight: 400;
+    line-height: 35px;
+    letter-spacing: 0.80px;
+    word-wrap: break-word;
+  }
+
+  .Group12:first-child .JoinNow {
+    width: 140px;
+    left: 165px;
+    top: 9px;
+  }
+
+  .Group12:last-child .JoinNow {
+    left: 36px;
+    top: 9px;
+    text-align: center;
+  }
+
+  .description-text {
+    left: 37px;
+    top: 91px;
+  }
+
+  .middle-description {
+    left: 433px;
+    top: 91px;
+  }
+
+  .right-description {
+    left: 830px;
+    top: 91px;
+    height: 175px;
+  }

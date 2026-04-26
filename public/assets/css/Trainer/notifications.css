@@ -1,0 +1,120 @@
+/* notifications.css */
+.notifications-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.notifications-actions {
+    display: flex;
+    gap: 15px;
+}
+
+.filter-btn {
+    position: relative;
+    padding: 8px 16px;
+    background-color: #282c34;
+    border: 1px solid #363a43;
+    color: #e4e4e4;
+    border-radius: 5px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.filter-btn:hover {
+    background-color: #363a43;
+}
+
+.filter-dropdown {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background-color: #1c1e24;
+    border: 1px solid #363a43;
+    border-radius: 5px;
+    padding: 10px;
+    margin-top: 5px;
+    display: none;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 200px;
+    z-index: 1000;
+}
+
+.filter-btn:focus .filter-dropdown,
+.filter-btn:hover .filter-dropdown {
+    display: flex;
+}
+
+.filter-dropdown label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #e4e4e4;
+    padding: 5px;
+    cursor: pointer;
+}
+
+.notifications-container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.notifications-group {
+    background-color: #1c1e24;
+    border-radius: 10px;
+    padding: 20px;
+    border: 1px solid #282c34;
+}
+
+.date-header {
+    color: #888;
+    font-size: 0.9em;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #363a43;
+}
+
+.load-more-btn {
+    background-color: transparent;
+    border: 1px solid #363a43;
+    color: #e4e4e4;
+    padding: 12px 24px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 30px auto;
+    display: block;
+    transition: all 0.3s ease;
+}
+
+.load-more-btn:hover {
+    background-color: #282c34;
+}
+
+/* Responsive Adjustments */
+@media screen and (max-width: 768px) {
+    .notifications-header {
+        flex-direction: column;
+        gap: 15px;
+        align-items: stretch;
+    }
+
+    .notifications-actions {
+        flex-direction: column;
+    }
+
+    .filter-btn, .mark-read-btn {
+        width: 100%;
+    }
+
+    .filter-dropdown {
+        width: 100%;
+        position: static;
+        margin-top: 10px;
+    }
+}

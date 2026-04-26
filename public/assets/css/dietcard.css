@@ -1,0 +1,318 @@
+.back-btn {
+    position: fixed;  
+    top: 20px;
+    left: 20px;
+    padding: 5px 10px;
+    color: white;
+    border: 1px solid white;
+    background-color: rgba(0, 0, 0);
+    border-radius: 100px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+    z-index: 1000;
+  }
+  
+  .back-btn:hover {
+    background-color: rgba(89, 89, 89, 0.8);
+  }
+
+.container {
+    max-width: 1200px;
+    color: white;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.left-column {
+    flex: 1;
+    min-width: 300px;
+    background-color: #1e1e1e;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+.right-column {
+    flex: 2;
+    min-width: 300px;
+    background-color: #1e1e1e;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+.meal-name {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #bb86fc;
+    text-align: center;
+}
+
+.meal-image-container {
+    width: 200px;
+    height: 200px;
+    margin: 0 auto 30px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 4px solid #bb86fc;
+    box-shadow: 0 0 15px rgba(187,134,252,0.3);
+}
+
+.meal-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.nutrients {
+    background-color: #252525;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.nutrient-title {
+    text-align: center;
+    margin-bottom: 15px;
+    color: #03dac6;
+    font-size: 20px;
+}
+
+.nutrient-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #333;
+}
+
+.nutrient-item:last-child {
+    border-bottom: none;
+}
+
+.ingredient-list {
+    background-color: #252525;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.section-title {
+    color: #03dac6;
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+ul {
+    list-style-position: inside;
+    padding-left: 15px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+.instructions {
+    background-color: #252525;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.instruction-step {
+    margin-bottom: 15px;
+    display: flex;
+}
+
+.step-number {
+    background-color: #bb86fc;
+    color: #121212;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 15px;
+    flex-shrink: 0;
+}
+
+.step-text {
+    flex: 1;
+}
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+}
+
+.Rectangle49 {
+    width: 910px;
+    height: 106px;
+    left: 419px;
+    top: 105px;
+    position: absolute;
+    background: #393939;
+    border-radius: 20px;
+}
+
+.Group357 {
+    width: 406px;
+    height: 67px;
+    left: 482px;
+    top: 124px;
+    position: absolute;
+}
+
+.Group350, .Group351, .Group352, .Group353 {
+    width: 76px;
+    height: 67px;
+    position: absolute;
+}
+
+.Group350 { left: 0; }
+.Group351 { left: 110px; }
+.Group352 { left: 220px; }
+.Group353 { left: 330px; }
+
+.Rectangle50 {
+    width: 76px;
+    height: 67px;
+    left: 0;
+    top: 0;
+    position: absolute;
+    background: white;
+    border-radius: 20px;
+}
+
+[class^="Day"] {
+    left: 14px;
+    top: 21px;
+    position: absolute;
+    font-size: 20px;
+    font-family: Outfit;
+    font-weight: 600;
+    word-wrap: break-word;
+}
+
+.Day1 { color: #3700FF; }
+.Day2, .Day3, .Day4 { color: #393939; }
+
+.Rectangle2 {
+    background: white;
+    border-radius: 20px;
+}
+
+.Rectangle2:first-of-type {
+    width: 193px;
+    height: 42px;
+    left: 1093px;
+    top: 136px;
+    position: absolute;
+}
+
+.Completed {
+    width: 126px;
+    height: 24px;
+    left: 1133px;
+    top: 141px;
+    position: absolute;
+    color: black;
+    font-size: 24px;
+    font-family: Outfit;
+    font-weight: 600;
+    word-wrap: break-word;
+}
+
+.Group8395 {
+    width: 1397px;
+    height: 400px;
+    position: relative;
+}
+
+.Group8395 .Rectangle2 {
+    width: 123px;
+    height: 34px;
+    left: 73px;
+    top: 357px;
+    position: absolute;
+    background: #FFED00;
+}
+
+.Submit {
+    left: 30px;
+    top: 7px;
+    position: absolute;
+    color: black;
+    font-size: 16px;
+    font-family: Outfit;
+    font-weight: 600;
+    word-wrap: break-word;
+}
+
+.Footer {
+    width: 1397px;
+    height: 321px;
+    left: 0;
+    top: 0;
+    position: absolute;
+}
+
+.Group198 {
+    width: 899.42px;
+    height: 82px;
+    left: 72.79px;
+    top: 0;
+    position: absolute;
+}
+
+.Group198 .text {
+    width: 899.42px;
+    left: 0;
+    top: 59px;
+    position: absolute;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.Feedback {
+    width: 170px;
+    left: 0;
+    top: 0;
+    position: absolute;
+    color: #FFED00;
+    font-size: 28px;
+    font-family: Outfit;
+    font-weight: 600;
+    word-wrap: break-word;
+}
+
+.Group196 {
+    width: 1397px;
+    height: 166px;
+    left: 0;
+    top: 155px;
+    position: absolute;
+}
+
+.Group196 .text {
+    width: 418.30px;
+    left: 0;
+    top: 20px;
+    position: absolute;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.Rectangle20 {
+    width: 1322.21px;
+    height: 166px;
+    left: 74.79px;
+    top: 0;
+    position: absolute;
+    border-radius: 50px;
+    border: 1px #FFED00 solid;
+}
